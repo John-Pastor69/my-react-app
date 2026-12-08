@@ -1,9 +1,13 @@
 # Overall System UML Diagram
 
-This diagram showed how the client interface, domain workflows, Firebase
-services, stored records, and external integrations worked together. It
-reflected the repository source rather than a live Firebase deployment.
-Firestore links showed feature access, not direct links between collections.
+This class diagram summarizes how the client, domain workflows, Firebase
+services, stored records, and external integrations work together. It reflects
+the repository source, not a live Firebase deployment. Firestore links show
+feature access, not database-enforced relationships.
+
+See the [Firestore Document Model](./firestore-class-uml.md) for embedded
+document structures and the [sequence diagrams](./context-sequence-diagram.md)
+for interaction flows.
 
 ```mermaid
 classDiagram

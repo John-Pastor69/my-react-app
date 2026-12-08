@@ -1,10 +1,12 @@
 # System UML Diagram (Mermaid)
 
-This diagram explained how the client application, domain workflows, Firebase
-services, and stored records worked together. It reflected the repository
-source, not a live Firebase export; security rules and deployed settings were
-not shown. Some components appeared in multiple segments to make their
-separate relationships clear.
+This class diagram summarizes the client, domain workflows, Firebase services,
+and stored records reflected in the repository source. It is not a live
+Firebase export and does not show security rules or deployed settings.
+Components may appear in multiple segments for readability.
+
+For the Firestore document model, see the [Class UML Diagram](./firestore-class-uml.md).
+For user and service interactions, see the [System Context Sequence Diagram](./context-sequence-diagram.md).
 
 The system was split into five segments.
 
